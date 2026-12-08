@@ -43,3 +43,24 @@ Masukkan operator (+): *
 Masukkan angka kedua: 100
 Hasil: 10000.0
 ```
+
+## Struktur Proyek
+
+| Berkas | Peran |
+|---|---|
+| `Membuat Kerangka Kalkulator` | Program kalkulator |
+| `README.md` | Dokumentasi proyek |
+
+## Dokumentasi Teknis
+
+### Flowchart
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[/Masukkan angka pertama/]
+    B --> C[/Masukkan operator/]
+    C --> D[/Masukkan angka kedua/]
+    D --> E[Hitung sesuai operator]
+    E --> F[/Tampilkan hasil/]
+    F --> G([Selesai])
+```
