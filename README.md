@@ -38,10 +38,8 @@ cd Proyek-Kolaborasi-Python---
 
 '''text
 === KALKULATOR SEDERHANA ===
-
 Masukkan angka pertama: 100
 Masukkan operator (+): *
 Masukkan angka kedua: 100
-
 Hasil: 10000.0
 '''
