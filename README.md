@@ -24,10 +24,10 @@ Kalkulator Sederhana adalah program berbasis Python untuk melakukan perhitungan 
 
 Alternatif dengan Git:
 
-'''bash
+```bash
 git clone https://github.com/jeposh12/Proyek-Kolaborasi-Python---.git
 cd Proyek-Kolaborasi-Python---
-'''
+```
 
 ## Panduan Menjalankan
 
@@ -36,10 +36,10 @@ cd Proyek-Kolaborasi-Python---
 
 ## Contoh Penggunaan
 
-'''text
+```text
 === KALKULATOR SEDERHANA ===
 Masukkan angka pertama: 100
 Masukkan operator (+): *
 Masukkan angka kedua: 100
 Hasil: 10000.0
-'''
+```
