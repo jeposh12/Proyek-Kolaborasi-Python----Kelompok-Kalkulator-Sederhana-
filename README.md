@@ -15,3 +15,30 @@ Kalkulator Sederhana adalah program berbasis Python untuk melakukan perhitungan 
 
 - Python 3
 - Visual Studio Code dengan ekstensi Python dan Python Debugger
+
+## Panduan Instalasi
+
+1. Buka [repositori proyek](https://github.com/jeposh12/Proyek-Kolaborasi-Python---).
+2. Klik *<> Code, lalu pilih **Download ZIP*.
+3. Ekstrak file ZIP.
+
+Alternatif dengan Git:
+
+bash
+git clone https://github.com/jeposh12/Proyek-Kolaborasi-Python---.git
+cd Proyek-Kolaborasi-Python---
+
+
+## Panduan Menjalankan
+
+1. Buka file Membuat Kerangka Kalkulator dengan Visual Studio Code.
+2. Jalankan file menggunakan *Python Debugger*.
+
+## Contoh Penggunaan
+
+text
+=== KALKULATOR SEDERHANA ===
+Masukkan angka pertama: 100
+Masukkan operator (+): *
+Masukkan angka kedua: 100
+Hasil: 10000.0
