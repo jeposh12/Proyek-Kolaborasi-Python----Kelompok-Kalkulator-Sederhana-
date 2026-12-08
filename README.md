@@ -19,7 +19,7 @@ Kalkulator Sederhana adalah program berbasis Python untuk melakukan perhitungan 
 ## Panduan Instalasi
 
 1. Buka [repositori proyek](https://github.com/jeposh12/Proyek-Kolaborasi-Python---).
-2. Klik *<> Code, lalu pilih **Download ZIP*.
+2. Klik **Code**, lalu pilih **Download ZIP**.
 3. Ekstrak file ZIP.
 
 Alternatif dengan Git:
